@@ -82,16 +82,19 @@
   </p>
 
   <p style="margin-top: 8px; margin-bottom: 10px;">
+    <!-- GitHub Circle -->
     <a href="https://github.com/namandixit07" style="text-decoration: none;">
-      <img src="https://skillicons.dev/icons?i=github&theme=light" height="32" style="vertical-align: middle;" alt="GitHub" />
+      <img src="https://img.shields.io/badge/-181717?style=flat&logo=github&logoColor=white&labelColor=181717" height="32" style="vertical-align: middle; border-radius: 50%;" alt="GitHub" />
     </a>
     &nbsp;&nbsp;
+    <!-- LinkedIn Circle -->
     <a href="https://www.linkedin.com/in/namandixit07" style="text-decoration: none;">
-      <img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="32" style="vertical-align: middle;" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=0A66C2" height="32" style="vertical-align: middle; border-radius: 50%;" alt="LinkedIn" />
     </a>
     &nbsp;&nbsp;
+    <!-- LeetCode Circle -->
     <a href="https://leetcode.com/u/Naman_Dixit/" style="text-decoration: none;">
-      <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="32" style="vertical-align: middle;" alt="LeetCode" />
+      <img src="https://img.shields.io/badge/-FFA116?style=flat&logo=leetcode&logoColor=white&labelColor=FFA116" height="32" style="vertical-align: middle; border-radius: 50%;" alt="LeetCode" />
     </a>
   </p>
 
