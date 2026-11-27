@@ -87,9 +87,9 @@
       <img src="https://img.shields.io/badge/-181717?style=flat&logo=github&logoColor=white&labelColor=181717" height="32" style="vertical-align: middle; border-radius: 50%;" alt="GitHub" />
     </a>
     &nbsp;&nbsp;
-    <!-- LinkedIn Circle -->
+ <!-- LinkedIn Circle -->
     <a href="https://www.linkedin.com/in/namandixit07" style="text-decoration: none;">
-      <img src="https://img.shields.io/badge/-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=0A66C2" height="32" style="vertical-align: middle; border-radius: 50%;" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzSDVDMy45IDMgMyAzLjkgMyA1djE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMnpNODUgMTlIN1YxMGgzdjkuMXptLTEuNS0xMC40Yy0xIDAtMS44LS44LTEuOC0xLjhTMjcuNiA1IDcuNSA1cTEuOC44IDEuOCAxLjhjMCAxLS44IDEuOC0xLjggMS44ek0xOSAxaC0zdi01LjRjMC0xLjMtLjUtMi4yLTEuNy0yLjItLjkgMC0xLjQuNi0xLjcgMS4yLS4xLjItLjEuNS0uMS44VjE5aC0zVjEwLjFoM3YxLjNjLjUtLjcgMS4zLTEuNyAzLjItMS43IDIuMyAwIDQgMS41IDQgNC44VjE5eiIvPjwvc3ZnPg==&labelColor=0A66C2" height="32" style="vertical-align: middle; border-radius: 50%;" alt="LinkedIn" />
     </a>
     &nbsp;&nbsp;
     <!-- LeetCode Circle -->
